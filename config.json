@@ -1,0 +1,25 @@
+{
+  "max_notifications_per_run": 10,
+  "pages": 3,
+  "discount": 0.25,
+  "min_samples": 8,
+  "watches": [
+    {
+      "name": "Điện thoại TPHCM",
+      "url": "https://www.chotot.com/mua-ban-dien-thoai-tp-ho-chi-minh",
+      "models": ["iphone 11", "iphone 12", "iphone 12 pro max", "iphone 13", "iphone 14", "iphone 15", "galaxy s23", "s23 ultra", "s24"],
+      "split_by_storage": true,
+      "exclude": ["xác", "hỏng", "lock", "icloud", "mất nguồn", "bể", "vỡ"],
+      "min_price": 1000000,
+      "max_price": 15000000
+    },
+    {
+      "name": "Linh kiện PC Bình Chánh",
+      "url": "https://www.chotot.com/mua-ban-linh-kien-huyen-binh-chanh-tp-ho-chi-minh",
+      "models": ["i5-9400f", "i5-8400", "i7-8700", "ryzen 5", "rtx 3060", "gtx 1660", "gtx 1060", "x79", "h310", "b365"],
+      "exclude": ["xác", "hỏng", "lỗi"],
+      "min_price": 50000,
+      "max_price": 3000000
+    }
+  ]
+}
